@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tangent Line Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tangent Line Quiz</h1>
+        <p class="subtitle">Find the equation of the tangent line at the highlighted point</p>
+        
+        <div class="content-wrapper">
+            <div class="canvas-container">
+                <canvas id="graphCanvas" width="500" height="500"></canvas>
+                <div class="point-info">
+                    Point: (<span id="pointX">0</span>, <span id="pointY">0</span>)
+                </div>
+            </div>
+            
+            <div class="input-section">
+                <div class="form-group">
+                    <label for="equationInput">Tangent Line Equation:</label>
+                    <input 
+                        type="text" 
+                        id="equationInput" 
+                        placeholder="e.g., y = 2x + 3 or y - 5 = 2(x - 1)"
+                        autofocus
+                    >
+                    <p class="hint">Use one of these formats:
+                        <br>• Slope-intercept: <code>y = mx + b</code>
+                        <br>• Point-slope: <code>y - y₀ = m(x - x₀)</code>
+                    </p>
+                </div>
+                
+                <button id="submitBtn" class="btn btn-submit">Submit Answer</button>
+                
+                <div id="feedback" class="feedback hidden">
+                    <div id="feedbackContent"></div>
+                    <div id="correctInfo" class="correct-info hidden"></div>
+                    <button id="nextBtn" class="btn btn-next">Next Question</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="stats">
+            <span>Score: <span id="score">0</span>/<span id="total">0</span></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
